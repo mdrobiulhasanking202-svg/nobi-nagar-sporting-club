@@ -27,7 +27,6 @@
       <img class="brand-logo" src="images/logo.png" alt="Nobi Nagar Sporting Club logo"
            width="48" height="48" style="width:48px;height:48px;border-radius:50%;object-fit:cover;"
            data-fallback="logo" />
-      <!-- EDIT HERE: club short name -->
       <span class="brand-text">Nobi Nagar <small>Sporting Club</small></span>
     </a>
 
@@ -57,7 +56,6 @@
   <div class="container hero-inner">
     <div class="hero-text">
       <span class="pill"><i class="fa-solid fa-star"></i> <span data-i18n="hero.pill">Est. 2010 - Community Club</span></span>
-      <!-- EDIT HERE: club name -->
       <h1>Nobi Nagar <span>Sporting Club</span></h1>
       <p class="tagline" data-i18n="hero.tagline">One club, one family. We play cricket and football with heart - and everyone is welcome.</p>
       <div class="hero-actions">
@@ -72,7 +70,7 @@
     </div>
 
     <div class="hero-media">
-      <!-- EDIT HERE: replace images/ground.jpg -->
+      <!-- EDIT HERE: replace images/ground.jpg with your ground photo -->
       <figure class="media-card">
         <img src="images/ground.jpg" alt="Our home ground" data-fallback="ground" />
         <figcaption>
@@ -190,6 +188,8 @@
 </section>
 
 <!-- ===== SQUAD ===== -->
+<!-- EDIT HERE: all player data lives in script.js (search for "const players").
+     Cards are made by the script. Do not add player cards here. -->
 <section class="section" id="squad">
   <div class="container">
     <header class="section-head">
@@ -197,36 +197,11 @@
       <p data-i18n="squad.sub">Meet the players who wear our colours.</p>
     </header>
 
-    <div class="grid-4">
-      <!-- EDIT HERE: change images/player1.jpg and the player text -->
-      <article class="player-card">
-        <div class="avatar"><img src="images/player1.jpg" alt="Cricket captain" data-fallback="player" /></div>
-        <h3 data-i18n="squad.p1name">[Player Name]</h3>
-        <p class="role" data-i18n="squad.captainCricket">Cricket Captain</p>
-        <p class="role-sub" data-i18n="squad.p1role">[All-Rounder]</p>
-      </article>
+    <h3 class="squad-title"><i class="fa-solid fa-baseball-bat-ball"></i> <span data-i18n="squad.cricketTeam">Cricket Team</span></h3>
+    <div class="grid-4" id="cricketSquad"></div>
 
-      <article class="player-card">
-        <div class="avatar"><img src="images/player2.jpg" alt="Football captain" data-fallback="player" /></div>
-        <h3 data-i18n="squad.p2name">[Player Name]</h3>
-        <p class="role" data-i18n="squad.captainFootball">Football Captain</p>
-        <p class="role-sub" data-i18n="squad.p2role">[Striker]</p>
-      </article>
-
-      <article class="player-card">
-        <div class="avatar"><img src="images/player3.jpg" alt="Key player" data-fallback="player" /></div>
-        <h3 data-i18n="squad.p3name">[Player Name]</h3>
-        <p class="role" data-i18n="squad.keyPlayer">Key Player</p>
-        <p class="role-sub" data-i18n="squad.p3role">[Bowler]</p>
-      </article>
-
-      <article class="player-card">
-        <div class="avatar"><img src="images/player4.jpg" alt="Key player" data-fallback="player" /></div>
-        <h3 data-i18n="squad.p4name">[Player Name]</h3>
-        <p class="role" data-i18n="squad.keyPlayer">Key Player</p>
-        <p class="role-sub" data-i18n="squad.p4role">[Goalkeeper]</p>
-      </article>
-    </div>
+    <h3 class="squad-title football"><i class="fa-solid fa-futbol"></i> <span data-i18n="squad.footballTeam">Football Team</span></h3>
+    <div class="grid-4" id="footballSquad"></div>
   </div>
 </section>
 
