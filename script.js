@@ -150,6 +150,7 @@ function svgPlaceholder(title, from, to){
 }
 
 const fallbacks = {
+  logo:    function(){ return svgPlaceholder("NNS", "#0e9f6e", "#0b7d56"); },
   ground:  function(){ return svgPlaceholder("Our Home Ground", "#0e9f6e", "#0b7d56"); },
   team:    function(){ return svgPlaceholder("Our Full Squad", "#2aa9e0", "#0e9f6e"); },
   player:  function(){ return svgPlaceholder("Player Photo", "#ffc233", "#ff7a1a"); },
@@ -228,9 +229,6 @@ function initForm(){
     message.textContent = tpl.replace("{name}", name);
 
     form.reset();
-
-    /* NOTE: this form does not send data anywhere.
-       Connect Google Forms, Formspree or WhatsApp to collect requests. */
   });
 }
 
