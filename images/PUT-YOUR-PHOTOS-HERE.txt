@@ -8,17 +8,17 @@ CLUB
   ground.jpg    home ground photo
   team.jpg      full team group photo
 
-CRICKET PLAYERS (11 photos)
-  cricket1.jpg   cricket2.jpg   cricket3.jpg
-  cricket4.jpg   cricket5.jpg   cricket6.jpg
-  cricket7.jpg   cricket8.jpg   cricket9.jpg
-  cricket10.jpg  cricket11.jpg
+CRICKET PLAYERS (16 photos)
+  cricket1.jpg   cricket2.jpg   cricket3.jpg   cricket4.jpg
+  cricket5.jpg   cricket6.jpg   cricket7.jpg   cricket8.jpg
+  cricket9.jpg   cricket10.jpg  cricket11.jpg  cricket12.jpg
+  cricket13.jpg  cricket14.jpg  cricket15.jpg  cricket16.jpg
 
-FOOTBALL PLAYERS (11 photos)
-  football1.jpg   football2.jpg   football3.jpg
-  football4.jpg   football5.jpg   football6.jpg
-  football7.jpg   football8.jpg   football9.jpg
-  football10.jpg  football11.jpg
+FOOTBALL PLAYERS (16 photos)
+  football1.jpg   football2.jpg   football3.jpg   football4.jpg
+  football5.jpg   football6.jpg   football7.jpg   football8.jpg
+  football9.jpg   football10.jpg  football11.jpg  football12.jpg
+  football13.jpg  football14.jpg  football15.jpg  football16.jpg
 
 GALLERY (4 photos)
   gallery1.jpg  gallery2.jpg  gallery3.jpg  gallery4.jpg
