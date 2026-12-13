@@ -12,13 +12,13 @@ const players = [
   /* ---------- CRICKET TEAM ---------- */
   { sport: "cricket", num: 1, photo: "images/cricket1.jpg",
     name: ["Md Ontor", "মোঃ অন্তর"],
-    role: ["Captain - Batsman", "অধিনায়ক - ব্যাটসম্যান"],
+    role: ["Captain - Bowler", "অধিনায়ক -বোলার"],
     info: ["Right-hand bat", "ডানহাতি ব্যাটসম্যান"] },
 
   { sport: "cricket", num: 2, photo: "images/cricket2.jpg",
-    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    name: ["Yeasin Arafat", "ইয়াসিন আরাফাত"],
     role: ["Vice Captain", "সহ-অধিনায়ক"],
-    info: ["Add player info", "তথ্য যোগ করুন"] },
+    info: ["Right-hand bat", "ডানহাতি ব্যাটসম্যান"] },
 
   { sport: "cricket", num: 3, photo: "images/cricket3.jpg",
     name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
