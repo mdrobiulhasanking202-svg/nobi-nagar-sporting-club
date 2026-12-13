@@ -1,9 +1,128 @@
 /* =========================================================
    NOBI NAGAR SPORTING CLUB - SCRIPT
-   EDIT HERE to change text, links or the fallback images
+   EDIT HERE to change text, links, players or fallback images
    ========================================================= */
 
-/* ---------- 1. LANGUAGE TEXTS (EDIT HERE) ----------
+/* ---------- 1. PLAYERS (EDIT HERE) ----------
+   One block per player. Add or delete blocks as you like.
+   Each text has [English, Bengali].
+   "photo" is the file in the images folder.
+   "sport" is "cricket" or "football". */
+const players = [
+  /* ---------- CRICKET TEAM ---------- */
+  { sport: "cricket", num: 1, photo: "images/cricket1.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Captain - Batsman", "অধিনায়ক - ব্যাটসম্যান"],
+    info: ["Right-hand bat", "ডানহাতি ব্যাটসম্যান"] },
+
+  { sport: "cricket", num: 2, photo: "images/cricket2.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Vice Captain", "সহ-অধিনায়ক"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "cricket", num: 3, photo: "images/cricket3.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Batsman", "ব্যাটসম্যান"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "cricket", num: 4, photo: "images/cricket4.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Batsman", "ব্যাটসম্যান"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "cricket", num: 5, photo: "images/cricket5.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["All-Rounder", "অলরাউন্ডার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "cricket", num: 6, photo: "images/cricket6.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["All-Rounder", "অলরাউন্ডার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "cricket", num: 7, photo: "images/cricket7.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Wicketkeeper", "উইকেটকিপার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "cricket", num: 8, photo: "images/cricket8.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Bowler", "বোলার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "cricket", num: 9, photo: "images/cricket9.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Bowler", "বোলার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "cricket", num: 10, photo: "images/cricket10.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Bowler", "বোলার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "cricket", num: 11, photo: "images/cricket11.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Bowler", "বোলার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  /* ---------- FOOTBALL TEAM ---------- */
+  { sport: "football", num: 1, photo: "images/football1.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Goalkeeper", "গোলকিপার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 2, photo: "images/football2.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Defender", "ডিফেন্ডার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 3, photo: "images/football3.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Defender", "ডিফেন্ডার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 4, photo: "images/football4.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Defender", "ডিফেন্ডার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 5, photo: "images/football5.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Defender", "ডিফেন্ডার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 6, photo: "images/football6.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Midfielder - Captain", "মিডফিল্ডার - অধিনায়ক"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 7, photo: "images/football7.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Midfielder", "মিডফিল্ডার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 8, photo: "images/football8.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Midfielder", "মিডফিল্ডার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 9, photo: "images/football9.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Striker", "স্ট্রাইকার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 10, photo: "images/football10.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Striker", "স্ট্রাইকার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 11, photo: "images/football11.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Winger", "উইঙ্গার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] }
+];
+
+/* ---------- 2. LANGUAGE TEXTS (EDIT HERE) ----------
    Each key has [English, Bengali]. Change the words as you like. */
 const translations = {
   "nav.home": ["Home", "হোম"],
@@ -60,17 +179,8 @@ const translations = {
     "Meet the players who wear our colours.",
     "আমাদের রং পরা খেলোয়াড়দের সঙ্গে পরিচিত হোন।"
   ],
-  "squad.captainCricket": ["Cricket Captain", "ক্রিকেট অধিনায়ক"],
-  "squad.captainFootball": ["Football Captain", "ফুটবল অধিনায়ক"],
-  "squad.keyPlayer": ["Key Player", "মূল খেলোয়াড়"],
-  "squad.p1name": ["[Player Name]", "[খেলোয়াড়ের নাম]"],
-  "squad.p2name": ["[Player Name]", "[খেলোয়াড়ের নাম]"],
-  "squad.p3name": ["[Player Name]", "[খেলোয়াড়ের নাম]"],
-  "squad.p4name": ["[Player Name]", "[খেলোয়াড়ের নাম]"],
-  "squad.p1role": ["[All-Rounder]", "[অলরাউন্ডার]"],
-  "squad.p2role": ["[Striker]", "[স্ট্রাইকার]"],
-  "squad.p3role": ["[Bowler]", "[বোলার]"],
-  "squad.p4role": ["[Goalkeeper]", "[গোলকিপার]"],
+  "squad.cricketTeam": ["Cricket Team", "ক্রিকেট দল"],
+  "squad.footballTeam": ["Football Team", "ফুটবল দল"],
 
   "gallery.title": ["Photo Gallery", "ছবির গ্যালারি"],
   "gallery.sub": ["Match highlights and club moments.", "ম্যাচের সেরা মুহূর্ত ও ক্লাবের স্মৃতি।"],
@@ -109,7 +219,7 @@ const translations = {
   "footer.rights": ["All rights reserved.", "সর্বস্বত্ব সংরক্ষিত।"]
 };
 
-/* ---------- 2. LANGUAGE SWITCH ---------- */
+/* ---------- 3. LANGUAGE SWITCH ---------- */
 const LANG_KEY = "nns-club-lang";
 let currentLang = "en";
 
@@ -130,11 +240,13 @@ function applyLanguage(lang){
   const label = document.getElementById("langLabel");
   if (label) label.textContent = lang === "bn" ? "English" : "বাংলা";
 
+  renderSquad();
+
   try { localStorage.setItem(LANG_KEY, lang); } catch(e) {}
 }
 
-/* ---------- 3. FALLBACK IMAGES (EDIT HERE) ----------
-   If images/xxx.jpg is missing, a coloured placeholder appears. */
+/* ---------- 4. FALLBACK IMAGES (EDIT HERE) ----------
+   If a photo file is missing, a coloured placeholder appears. */
 function svgPlaceholder(title, from, to){
   const svg =
     '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">' +
@@ -152,13 +264,16 @@ function svgPlaceholder(title, from, to){
 const fallbacks = {
   logo:    function(){ return svgPlaceholder("NNS", "#0e9f6e", "#0b7d56"); },
   ground:  function(){ return svgPlaceholder("Our Home Ground", "#0e9f6e", "#0b7d56"); },
-  team:    function(){ return svgPlaceholder("Our Full Squad", "#2aa9e0", "#0e9f6e"); },
+  team:    function(){ return svgPlaceholder("Our Team", "#2aa9e0", "#0e9f6e"); },
   player:  function(){ return svgPlaceholder("Player Photo", "#ffc233", "#ff7a1a"); },
   gallery: function(){ return svgPlaceholder("Club Photo", "#ff7a1a", "#ffc233"); }
 };
 
 function attachFallbacks(){
   document.querySelectorAll("img[data-fallback]").forEach(function(img){
+    if (img.dataset.fallbackDone) return;
+    img.dataset.fallbackDone = "1";
+
     img.addEventListener("error", function(){
       const make = fallbacks[img.dataset.fallback] || fallbacks.gallery;
       img.src = make();
@@ -170,7 +285,62 @@ function attachFallbacks(){
   });
 }
 
-/* ---------- 4. MOBILE NAV ---------- */
+/* ---------- 5. PLAYER CARDS ---------- */
+function renderSquad(){
+  const boxes = {
+    cricket:  document.getElementById("cricketSquad"),
+    football: document.getElementById("footballSquad")
+  };
+  if (!boxes.cricket && !boxes.football) return;
+
+  Object.keys(boxes).forEach(function(key){
+    if (boxes[key]) boxes[key].innerHTML = "";
+  });
+
+  const langIndex = currentLang === "bn" ? 1 : 0;
+
+  players.forEach(function(p){
+    const box = boxes[p.sport];
+    if (!box) return;
+
+    const card = document.createElement("article");
+    card.className = "player-card";
+
+    const avatar = document.createElement("div");
+    avatar.className = "avatar";
+    const img = document.createElement("img");
+    img.src = p.photo;
+    img.alt = p.name[langIndex];
+    img.setAttribute("data-fallback", "player");
+    avatar.appendChild(img);
+
+    const jersey = document.createElement("p");
+    jersey.className = "jersey";
+    jersey.textContent = "#" + p.num;
+
+    const name = document.createElement("h3");
+    name.textContent = p.name[langIndex];
+
+    const role = document.createElement("p");
+    role.className = "role";
+    role.textContent = p.role[langIndex];
+
+    const info = document.createElement("p");
+    info.className = "role-sub";
+    info.textContent = p.info[langIndex];
+
+    card.appendChild(avatar);
+    card.appendChild(jersey);
+    card.appendChild(name);
+    card.appendChild(role);
+    card.appendChild(info);
+    box.appendChild(card);
+  });
+
+  attachFallbacks();
+}
+
+/* ---------- 6. MOBILE NAV ---------- */
 function initNav(){
   const toggle = document.getElementById("navToggle");
   const links  = document.getElementById("navLinks");
@@ -186,7 +356,7 @@ function initNav(){
   });
 }
 
-/* ---------- 5. SCHEDULE FILTER ---------- */
+/* ---------- 7. SCHEDULE FILTER ---------- */
 function initFilter(){
   const buttons = document.querySelectorAll(".filter-btn");
   const cards   = document.querySelectorAll(".match-card");
@@ -205,7 +375,7 @@ function initFilter(){
   });
 }
 
-/* ---------- 6. JOIN FORM ---------- */
+/* ---------- 8. JOIN FORM ---------- */
 function initForm(){
   const form    = document.getElementById("joinForm");
   const message = document.getElementById("formMessage");
@@ -232,7 +402,7 @@ function initForm(){
   });
 }
 
-/* ---------- 7. START ---------- */
+/* ---------- 9. START ---------- */
 document.addEventListener("DOMContentLoaded", function(){
   let saved = "en";
   try { saved = localStorage.getItem(LANG_KEY) || "en"; } catch(e) {}
@@ -244,7 +414,6 @@ document.addEventListener("DOMContentLoaded", function(){
     applyLanguage(currentLang === "en" ? "bn" : "en");
   });
 
-  attachFallbacks();
   initNav();
   initFilter();
   initForm();
