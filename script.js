@@ -11,7 +11,7 @@
 const players = [
   /* ---------- CRICKET TEAM ---------- */
   { sport: "cricket", num: 1, photo: "images/cricket1.jpg",
-    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    name: ["Md Ontor", "মোঃ অন্তর"],
     role: ["Captain - Batsman", "অধিনায়ক - ব্যাটসম্যান"],
     info: ["Right-hand bat", "ডানহাতি ব্যাটসম্যান"] },
 
