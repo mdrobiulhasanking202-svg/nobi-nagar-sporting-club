@@ -7,6 +7,9 @@
   <title>Nobi Nagar Sporting Club | Cricket &amp; Football</title>
   <meta name="description" content="Nobi Nagar Sporting Club - a local cricket and football club. Join us, see our squad, matches and photos." />
 
+  <!-- EDIT HERE: club logo shown in the browser tab -->
+  <link rel="icon" type="image/png" href="images/logo.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -20,7 +23,10 @@
 <header class="site-header" id="siteHeader">
   <nav class="nav container">
     <a href="#home" class="brand">
-      <span class="brand-badge"><i class="fa-solid fa-trophy"></i></span>
+      <!-- EDIT HERE: club logo image = images/logo.png -->
+      <img class="brand-logo" src="images/logo.png" alt="Nobi Nagar Sporting Club logo"
+           width="48" height="48" style="width:48px;height:48px;border-radius:50%;object-fit:cover;"
+           data-fallback="logo" />
       <!-- EDIT HERE: club short name -->
       <span class="brand-text">Nobi Nagar <small>Sporting Club</small></span>
     </a>
@@ -74,9 +80,9 @@
           <span data-i18n="hero.groundCap">Our Home Ground</span>
         </figcaption>
       </figure>
-      <!-- EDIT HERE: replace images/team.jpg -->
+      <!-- EDIT HERE: replace images/team.jpg with your team photo -->
       <figure class="media-card">
-        <img src="images/team.jpg" alt="Our full squad" data-fallback="team" />
+        <img src="images/team.jpg" alt="Our team" data-fallback="team" />
         <figcaption>
           <i class="fa-solid fa-users"></i>
           <span data-i18n="hero.teamCap">Our Full Squad</span>
