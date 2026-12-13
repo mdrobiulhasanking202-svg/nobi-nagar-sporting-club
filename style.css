@@ -66,11 +66,7 @@ h1,h2,h3{line-height:1.2;margin:0 0 .5rem;font-weight:800;letter-spacing:-.01em;
 }
 .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
 .brand{display:flex;align-items:center;gap:.65rem;font-weight:800;}
-.brand-badge{
-  width:40px;height:40px;border-radius:12px;
-  display:grid;place-items:center;color:#fff;
-  background:linear-gradient(135deg,var(--emerald),var(--sky));
-}
+.brand-logo{width:48px;height:48px;border-radius:50%;object-fit:cover;background:var(--mint);border:1px solid var(--line);}
 .brand-text{font-size:1.05rem;line-height:1.1;}
 .brand-text small{display:block;font-size:.72rem;font-weight:600;color:var(--ink-soft);letter-spacing:.06em;text-transform:uppercase;}
 
@@ -190,17 +186,34 @@ h1,h2,h3{line-height:1.2;margin:0 0 .5rem;font-weight:800;letter-spacing:-.01em;
 .tag-football{background:#fff1e6;color:#c25a05;}
 
 /* ---------- Squad ---------- */
+.squad-title{
+  display:flex;align-items:center;gap:.65rem;
+  font-size:1.15rem;margin:2.4rem 0 1.1rem;
+}
+.squad-title:first-of-type{margin-top:0;}
+.squad-title i{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  font-size:.95rem;color:#fff;
+  background:linear-gradient(135deg,var(--emerald),var(--sky));
+}
+.squad-title.football i{background:linear-gradient(135deg,var(--orange),var(--amber));}
+
 .player-card{
   background:#fff;border-radius:var(--radius);padding:1.4rem 1rem;text-align:center;
   border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .15s;
 }
 .player-card:hover{transform:translateY(-4px);}
 .avatar{
-  width:112px;height:112px;border-radius:50%;overflow:hidden;margin:0 auto .9rem;
+  width:112px;height:112px;border-radius:50%;overflow:hidden;margin:0 auto .7rem;
   border:4px solid var(--amber);background:var(--gray);
 }
 .avatar img{width:100%;height:100%;object-fit:cover;}
-.player-card h3{font-size:1rem;}
+.jersey{
+  display:inline-block;margin:0 0 .35rem;
+  font-size:.72rem;font-weight:700;color:#8a5b00;
+  background:#fff8e6;border-radius:999px;padding:.1rem .6rem;
+}
+.player-card h3{font-size:1rem;margin-bottom:.25rem;}
 .role{font-size:.8rem;font-weight:700;color:var(--emerald-dark);margin:0;}
 .role-sub{font-size:.82rem;color:var(--ink-soft);margin:.15rem 0 0;}
 
@@ -269,4 +282,5 @@ h1,h2,h3{line-height:1.2;margin:0 0 .5rem;font-weight:800;letter-spacing:-.01em;
   .media-card img{height:220px;}
   .hero-stats{gap:1.2rem;}
   .section{padding:3rem 0;}
+  .squad-title{margin-top:1.8rem;}
 }
