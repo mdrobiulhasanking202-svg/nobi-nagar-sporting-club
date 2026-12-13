@@ -1,0 +1,27 @@
+IMAGES FOLDER
+=============
+
+Put your real photos in this folder. Use these exact names:
+
+  ground.jpg    - wide photo of your playing ground / field
+  team.jpg      - photo of the full team
+  player1.jpg   - cricket captain
+  player2.jpg   - football captain
+  player3.jpg   - key player
+  player4.jpg   - key player
+  gallery1.jpg  - match highlight
+  gallery2.jpg  - match highlight
+  gallery3.jpg  - club moment
+  gallery4.jpg  - club moment
+
+How to add a photo on GitHub:
+
+1. Open this folder on GitHub.
+2. Click "Add file" then "Upload files".
+3. Drag your photo in. Rename it before upload if the name is different.
+4. Click "Commit changes".
+
+Best size: about 1200 x 800 pixels, JPG, under 300 KB each.
+
+Until you add the photos, the website shows a coloured placeholder image.
+That is normal. The site still looks good.
