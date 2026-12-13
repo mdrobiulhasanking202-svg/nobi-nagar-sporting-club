@@ -1,6 +1,6 @@
 /* =========================================================
    NOBI NAGAR SPORTING CLUB - SCRIPT
-   /* EDIT HERE */ to change text, links or the fallback images
+   EDIT HERE to change text, links or the fallback images
    ========================================================= */
 
 /* ---------- 1. LANGUAGE TEXTS (EDIT HERE) ----------
@@ -135,16 +135,14 @@ function applyLanguage(lang){
 
 /* ---------- 3. FALLBACK IMAGES (EDIT HERE) ----------
    If images/xxx.jpg is missing, a coloured placeholder appears. */
-function svgPlaceholder(title, from, to, icon){
+function svgPlaceholder(title, from, to){
   const svg =
     '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">' +
       '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
         '<stop offset="0" stop-color="' + from + '"/><stop offset="1" stop-color="' + to + '"/>' +
       '</linearGradient></defs>' +
       '<rect width="1200" height="800" fill="url(#g)"/>' +
-      '<circle cx="600" cy="360" r="120" fill="rgba(255,255,255,0.16)"/>' +
-      '<text x="600" y="410" font-family="Poppins,Arial,sans-serif" font-size="120" ' +
-        'text-anchor="middle" fill="#ffffff">' + icon + '</text>' +
+      '<circle cx="600" cy="330" r="95" fill="rgba(255,255,255,0.18)"/>' +
       '<text x="600" y="580" font-family="Poppins,Arial,sans-serif" font-size="58" font-weight="700" ' +
         'text-anchor="middle" fill="#ffffff">' + title + '</text>' +
     '</svg>';
@@ -152,10 +150,10 @@ function svgPlaceholder(title, from, to, icon){
 }
 
 const fallbacks = {
-  ground:  function(){ return svgPlaceholder("Our Home Ground", "#0e9f6e", "#0b7d56", "*"); },
-  team:    function(){ return svgPlaceholder("Our Full Squad", "#2aa9e0", "#0e9f6e", "*"); },
-  player:  function(){ return svgPlaceholder("Player Photo", "#ffc233", "#ff7a1a", "*"); },
-  gallery: function(){ return svgPlaceholder("Club Photo", "#ff7a1a", "#ffc233", "*"); }
+  ground:  function(){ return svgPlaceholder("Our Home Ground", "#0e9f6e", "#0b7d56"); },
+  team:    function(){ return svgPlaceholder("Our Full Squad", "#2aa9e0", "#0e9f6e"); },
+  player:  function(){ return svgPlaceholder("Player Photo", "#ffc233", "#ff7a1a"); },
+  gallery: function(){ return svgPlaceholder("Club Photo", "#ff7a1a", "#ffc233"); }
 };
 
 function attachFallbacks(){
