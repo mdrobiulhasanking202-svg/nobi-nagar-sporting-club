@@ -1,27 +1,38 @@
-IMAGES FOLDER
-=============
+PUT YOUR PHOTOS IN THIS FOLDER
+==============================
 
-Put your real photos in this folder. Use these exact names:
+Use these exact names. Small letters. The .jpg or .png part must match.
 
-  ground.jpg    - wide photo of your playing ground / field
-  team.jpg      - photo of the full team
-  player1.jpg   - cricket captain
-  player2.jpg   - football captain
-  player3.jpg   - key player
-  player4.jpg   - key player
-  gallery1.jpg  - match highlight
-  gallery2.jpg  - match highlight
-  gallery3.jpg  - club moment
-  gallery4.jpg  - club moment
+CLUB
+  logo.png      club badge (square picture)
+  ground.jpg    home ground photo
+  team.jpg      full team group photo
 
-How to add a photo on GitHub:
+CRICKET PLAYERS (11 photos)
+  cricket1.jpg   cricket2.jpg   cricket3.jpg
+  cricket4.jpg   cricket5.jpg   cricket6.jpg
+  cricket7.jpg   cricket8.jpg   cricket9.jpg
+  cricket10.jpg  cricket11.jpg
 
-1. Open this folder on GitHub.
-2. Click "Add file" then "Upload files".
-3. Drag your photo in. Rename it before upload if the name is different.
-4. Click "Commit changes".
+FOOTBALL PLAYERS (11 photos)
+  football1.jpg   football2.jpg   football3.jpg
+  football4.jpg   football5.jpg   football6.jpg
+  football7.jpg   football8.jpg   football9.jpg
+  football10.jpg  football11.jpg
 
-Best size: about 1200 x 800 pixels, JPG, under 300 KB each.
+GALLERY (4 photos)
+  gallery1.jpg  gallery2.jpg  gallery3.jpg  gallery4.jpg
 
-Until you add the photos, the website shows a coloured placeholder image.
-That is normal. The site still looks good.
+HOW TO UPLOAD
+  1. Open your repo on github.com
+  2. Click the images folder
+  3. Click Add file, then Upload files
+  4. Drag the photos in
+  5. Click Commit changes
+
+If a photo is missing, the site shows a coloured placeholder.
+A square photo works best for players.
+
+WHERE THE NAMES LIVE
+  Player names, roles and photos are in script.js.
+  Search for: const players
