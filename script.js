@@ -65,6 +65,31 @@ const players = [
     role: ["Bowler", "বোলার"],
     info: ["Add player info", "তথ্য যোগ করুন"] },
 
+  { sport: "cricket", num: 12, photo: "images/cricket12.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Batsman", "ব্যাটসম্যান"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "cricket", num: 13, photo: "images/cricket13.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["All-Rounder", "অলরাউন্ডার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "cricket", num: 14, photo: "images/cricket14.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Bowler", "বোলার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "cricket", num: 15, photo: "images/cricket15.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Batsman", "ব্যাটসম্যান"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "cricket", num: 16, photo: "images/cricket16.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Bowler", "বোলার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
   /* ---------- FOOTBALL TEAM ---------- */
   { sport: "football", num: 1, photo: "images/football1.jpg",
     name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
@@ -117,6 +142,31 @@ const players = [
     info: ["Add player info", "তথ্য যোগ করুন"] },
 
   { sport: "football", num: 11, photo: "images/football11.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Winger", "উইঙ্গার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 12, photo: "images/football12.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Goalkeeper", "গোলকিপার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 13, photo: "images/football13.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Defender", "ডিফেন্ডার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 14, photo: "images/football14.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Midfielder", "মিডফিল্ডার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 15, photo: "images/football15.jpg",
+    name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
+    role: ["Striker", "স্ট্রাইকার"],
+    info: ["Add player info", "তথ্য যোগ করুন"] },
+
+  { sport: "football", num: 16, photo: "images/football16.jpg",
     name: ["[Player Name]", "[খেলোয়াড়ের নাম]"],
     role: ["Winger", "উইঙ্গার"],
     info: ["Add player info", "তথ্য যোগ করুন"] }
