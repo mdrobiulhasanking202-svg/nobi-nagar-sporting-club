@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT HERE: page title and search description -->
+  <title>Nobi Nagar Sporting Club | Cricket &amp; Football</title>
+  <meta name="description" content="Nobi Nagar Sporting Club - a local cricket and football club. Join us, see our squad, matches and photos." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== HEADER / NAV ===== -->
+<header class="site-header" id="siteHeader">
+  <nav class="nav container">
+    <a href="#home" class="brand">
+      <span class="brand-badge"><i class="fa-solid fa-trophy"></i></span>
+      <!-- EDIT HERE: club short name -->
+      <span class="brand-text">Nobi Nagar <small>Sporting Club</small></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" data-i18n="nav.home">Home</a></li>
+      <li><a href="#sports" data-i18n="nav.sports">Sports</a></li>
+      <li><a href="#schedule" data-i18n="nav.schedule">Schedule</a></li>
+      <li><a href="#squad" data-i18n="nav.squad">Squad</a></li>
+      <li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li>
+      <li><a href="#join" class="nav-cta" data-i18n="nav.join">Join Us</a></li>
+      <li>
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <i class="fa-solid fa-globe"></i>
+          <span id="langLabel">\u09ac\u09be\u0982\u09b2\u09be</span>
+        </button>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <span class="pill"><i class="fa-solid fa-star"></i> <span data-i18n="hero.pill">Est. 2010 - Community Club</span></span>
+      <!-- EDIT HERE: club name -->
+      <h1>Nobi Nagar <span>Sporting Club</span></h1>
+      <p class="tagline" data-i18n="hero.tagline">One club, one family. We play cricket and football with heart - and everyone is welcome.</p>
+      <div class="hero-actions">
+        <a href="#join" class="btn btn-primary"><i class="fa-solid fa-user-plus"></i> <span data-i18n="hero.join">Join Club</span></a>
+        <a href="#schedule" class="btn btn-ghost"><i class="fa-regular fa-calendar-days"></i> <span data-i18n="hero.schedule">Match Schedule</span></a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>120+</strong><span data-i18n="hero.statMembers">Members</span></li>
+        <li><strong>40+</strong><span data-i18n="hero.statMatches">Matches Played</span></li>
+        <li><strong>2</strong><span data-i18n="hero.statSports">Sports</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-media">
+      <!-- EDIT HERE: replace images/ground.jpg -->
+      <figure class="media-card">
+        <img src="images/ground.jpg" alt="Our home ground" data-fallback="ground" />
+        <figcaption>
+          <i class="fa-solid fa-location-dot"></i>
+          <span data-i18n="hero.groundCap">Our Home Ground</span>
+        </figcaption>
+      </figure>
+      <!-- EDIT HERE: replace images/team.jpg -->
+      <figure class="media-card">
+        <img src="images/team.jpg" alt="Our full squad" data-fallback="team" />
+        <figcaption>
+          <i class="fa-solid fa-users"></i>
+          <span data-i18n="hero.teamCap">Our Full Squad</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SPORTS ===== -->
+<section class="section" id="sports">
+  <div class="container">
+    <header class="section-head">
+      <h2 data-i18n="sports.title">Our Sports</h2>
+      <p data-i18n="sports.sub">Two games, one team spirit. Cricket in the winter, football all year.</p>
+    </header>
+
+    <div class="grid-2">
+      <article class="sport-card cricket">
+        <div class="sport-icon"><i class="fa-solid fa-baseball-bat-ball"></i></div>
+        <h3 data-i18n="sports.cricketTitle">Cricket</h3>
+        <p data-i18n="sports.cricketText">Practice, league games and friendly matches for all ages.</p>
+        <ul class="detail-list">
+          <li><i class="fa-regular fa-clock"></i><span><b data-i18n="sports.practice">Practice:</b> <em>[Add Practice Days]</em></span></li>
+          <li><i class="fa-solid fa-location-dot"></i><span><b data-i18n="sports.ground">Ground:</b> <em>[Add Ground / Turf Info]</em></span></li>
+          <li><i class="fa-solid fa-trophy"></i><span><b data-i18n="sports.tournament">Tournaments:</b> <em>[Add Tournament Info]</em></span></li>
+        </ul>
+        <a href="#join" class="btn btn-small"><span data-i18n="sports.join">Join this team</span> <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="sport-card football">
+        <div class="sport-icon"><i class="fa-solid fa-futbol"></i></div>
+        <h3 data-i18n="sports.footballTitle">Football</h3>
+        <p data-i18n="sports.footballText">Weekly training, local cup and a strong youth group.</p>
+        <ul class="detail-list">
+          <li><i class="fa-regular fa-clock"></i><span><b data-i18n="sports.practice">Practice:</b> <em>[Add Practice Days]</em></span></li>
+          <li><i class="fa-solid fa-location-dot"></i><span><b data-i18n="sports.ground">Ground:</b> <em>[Add Ground / Turf Info]</em></span></li>
+          <li><i class="fa-solid fa-trophy"></i><span><b data-i18n="sports.tournament">Tournaments:</b> <em>[Add Tournament Info]</em></span></li>
+        </ul>
+        <a href="#join" class="btn btn-small"><span data-i18n="sports.join">Join this team</span> <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SCHEDULE ===== -->
+<section class="section section-mint" id="schedule">
+  <div class="container">
+    <header class="section-head">
+      <h2 data-i18n="schedule.title">Upcoming Matches &amp; Practice</h2>
+      <p data-i18n="schedule.sub">Filter by sport. Come and cheer for the team.</p>
+    </header>
+
+    <div class="filter-row" id="filterRow" role="group" aria-label="Filter schedule">
+      <button class="filter-btn is-active" data-filter="all" data-i18n="filter.all">All</button>
+      <button class="filter-btn" data-filter="cricket" data-i18n="filter.cricket">Cricket</button>
+      <button class="filter-btn" data-filter="football" data-i18n="filter.football">Football</button>
+    </div>
+
+    <div class="grid-3" id="scheduleList">
+      <!-- EDIT HERE: copy a card to add a new match. Set data-sport to cricket or football -->
+      <article class="match-card" data-sport="cricket">
+        <span class="tag tag-cricket"><i class="fa-solid fa-baseball-bat-ball"></i> <span data-i18n="filter.cricket">Cricket</span></span>
+        <h3>[Match Title]</h3>
+        <p class="match-meta"><i class="fa-regular fa-calendar-days"></i> [Date &amp; Time]</p>
+        <p class="match-meta"><i class="fa-solid fa-location-dot"></i> [Venue]</p>
+      </article>
+
+      <article class="match-card" data-sport="football">
+        <span class="tag tag-football"><i class="fa-solid fa-futbol"></i> <span data-i18n="filter.football">Football</span></span>
+        <h3>[Match Title]</h3>
+        <p class="match-meta"><i class="fa-regular fa-calendar-days"></i> [Date &amp; Time]</p>
+        <p class="match-meta"><i class="fa-solid fa-location-dot"></i> [Venue]</p>
+      </article>
+
+      <article class="match-card" data-sport="cricket">
+        <span class="tag tag-cricket"><i class="fa-solid fa-baseball-bat-ball"></i> <span data-i18n="filter.cricket">Cricket</span></span>
+        <h3>[Match Title]</h3>
+        <p class="match-meta"><i class="fa-regular fa-calendar-days"></i> [Date &amp; Time]</p>
+        <p class="match-meta"><i class="fa-solid fa-location-dot"></i> [Venue]</p>
+      </article>
+
+      <article class="match-card" data-sport="football">
+        <span class="tag tag-football"><i class="fa-solid fa-futbol"></i> <span data-i18n="filter.football">Football</span></span>
+        <h3>[Match Title]</h3>
+        <p class="match-meta"><i class="fa-regular fa-calendar-days"></i> [Date &amp; Time]</p>
+        <p class="match-meta"><i class="fa-solid fa-location-dot"></i> [Venue]</p>
+      </article>
+
+      <article class="match-card" data-sport="cricket">
+        <span class="tag tag-cricket"><i class="fa-solid fa-baseball-bat-ball"></i> <span data-i18n="filter.cricket">Cricket</span></span>
+        <h3>[Match Title]</h3>
+        <p class="match-meta"><i class="fa-regular fa-calendar-days"></i> [Date &amp; Time]</p>
+        <p class="match-meta"><i class="fa-solid fa-location-dot"></i> [Venue]</p>
+      </article>
+
+      <article class="match-card" data-sport="football">
+        <span class="tag tag-football"><i class="fa-solid fa-futbol"></i> <span data-i18n="filter.football">Football</span></span>
+        <h3>[Match Title]</h3>
+        <p class="match-meta"><i class="fa-regular fa-calendar-days"></i> [Date &amp; Time]</p>
+        <p class="match-meta"><i class="fa-solid fa-location-dot"></i> [Venue]</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SQUAD ===== -->
+<section class="section" id="squad">
+  <div class="container">
+    <header class="section-head">
+      <h2 data-i18n="squad.title">Squad &amp; Captains</h2>
+      <p data-i18n="squad.sub">Meet the players who wear our colours.</p>
+    </header>
+
+    <div class="grid-4">
+      <!-- EDIT HERE: change images/player1.jpg and the player text -->
+      <article class="player-card">
+        <div class="avatar"><img src="images/player1.jpg" alt="Cricket captain" data-fallback="player" /></div>
+        <h3 data-i18n="squad.p1name">[Player Name]</h3>
+        <p class="role" data-i18n="squad.captainCricket">Cricket Captain</p>
+        <p class="role-sub" data-i18n="squad.p1role">[All-Rounder]</p>
+      </article>
+
+      <article class="player-card">
+        <div class="avatar"><img src="images/player2.jpg" alt="Football captain" data-fallback="player" /></div>
+        <h3 data-i18n="squad.p2name">[Player Name]</h3>
+        <p class="role" data-i18n="squad.captainFootball">Football Captain</p>
+        <p class="role-sub" data-i18n="squad.p2role">[Striker]</p>
+      </article>
+
+      <article class="player-card">
+        <div class="avatar"><img src="images/player3.jpg" alt="Key player" data-fallback="player" /></div>
+        <h3 data-i18n="squad.p3name">[Player Name]</h3>
+        <p class="role" data-i18n="squad.keyPlayer">Key Player</p>
+        <p class="role-sub" data-i18n="squad.p3role">[Bowler]</p>
+      </article>
+
+      <article class="player-card">
+        <div class="avatar"><img src="images/player4.jpg" alt="Key player" data-fallback="player" /></div>
+        <h3 data-i18n="squad.p4name">[Player Name]</h3>
+        <p class="role" data-i18n="squad.keyPlayer">Key Player</p>
+        <p class="role-sub" data-i18n="squad.p4role">[Goalkeeper]</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="section section-mint" id="gallery">
+  <div class="container">
+    <header class="section-head">
+      <h2 data-i18n="gallery.title">Photo Gallery</h2>
+      <p data-i18n="gallery.sub">Match highlights and club moments.</p>
+    </header>
+
+    <!-- EDIT HERE: replace images/gallery1.jpg ... gallery4.jpg -->
+    <div class="gallery-grid">
+      <figure><img src="images/gallery1.jpg" alt="Match highlight" data-fallback="gallery" /></figure>
+      <figure><img src="images/gallery2.jpg" alt="Match highlight" data-fallback="gallery" /></figure>
+      <figure><img src="images/gallery3.jpg" alt="Club moment" data-fallback="gallery" /></figure>
+      <figure><img src="images/gallery4.jpg" alt="Club moment" data-fallback="gallery" /></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== JOIN / CONTACT ===== -->
+<section class="section" id="join">
+  <div class="container join-inner">
+    <div class="join-text">
+      <h2 data-i18n="join.title">Join Us</h2>
+      <p data-i18n="join.sub">Players, supporters and visitors are all welcome. Fill in the form and we will call you back.</p>
+
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-location-dot"></i><span data-i18n="join.address">[Club Address], Nobi Nagar</span></li>
+        <li><i class="fa-solid fa-phone"></i><span>[+880 1XXX-XXXXXX]</span></li>
+        <li><i class="fa-solid fa-envelope"></i><span>[club@example.com]</span></li>
+      </ul>
+
+      <!-- EDIT HERE: put your real WhatsApp and Facebook links -->
+      <div class="social-row">
+        <a class="btn btn-whatsapp" href="https://wa.me/8801XXXXXXXXX" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> <span data-i18n="join.whatsapp">WhatsApp</span>
+        </a>
+        <a class="btn btn-facebook" href="https://facebook.com/yourclubpage" target="_blank" rel="noopener">
+          <i class="fa-brands fa-facebook-f"></i> <span data-i18n="join.facebook">Facebook</span>
+        </a>
+      </div>
+    </div>
+
+    <form class="join-form" id="joinForm" novalidate>
+      <div class="field">
+        <label for="name" data-i18n="form.name">Name</label>
+        <input id="name" name="name" type="text" required data-i18n-placeholder="form.namePh" placeholder="Your full name" />
+      </div>
+
+      <div class="field">
+        <label for="age" data-i18n="form.age">Age</label>
+        <input id="age" name="age" type="number" min="5" max="90" required data-i18n-placeholder="form.agePh" placeholder="e.g. 18" />
+      </div>
+
+      <div class="field">
+        <label for="interest" data-i18n="form.interest">Interest</label>
+        <select id="interest" name="interest" required>
+          <option value="cricket" data-i18n="form.optCricket">Cricket</option>
+          <option value="football" data-i18n="form.optFootball">Football</option>
+          <option value="both" data-i18n="form.optBoth">Both</option>
+          <option value="supporter" data-i18n="form.optSupporter">Supporter</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="phone" data-i18n="form.phone">Phone / WhatsApp</label>
+        <input id="phone" name="phone" type="tel" required data-i18n-placeholder="form.phonePh" placeholder="01XXXXXXXXX" />
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-full">
+        <i class="fa-solid fa-paper-plane"></i> <span data-i18n="form.submit">Send Request</span>
+      </button>
+
+      <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p><strong>Nobi Nagar Sporting Club</strong> &middot; <span data-i18n="footer.text">Play with heart. Play together.</span></p>
+    <p class="footer-small" data-i18n="footer.rights">All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
